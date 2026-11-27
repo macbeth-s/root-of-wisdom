@@ -19,5 +19,5 @@ Cataloguing the journal grants an extra **Fet**.
 - #Readable 
 - #Thing
 ### Mastery
-- [Lesson: Path & Pilgrim](https://uadaf.theevilroot.xyz/rowenarium/element/x.orchids.narcotics) x3
+- [Lesson: Path & Pilgrim](https://uadaf.theevilroot.xyz/rowenarium/element/x.path.pilgrim) x3
 - Lesson: [[s.transcendence.ascendance|Transcendence & Ascendance]] x1

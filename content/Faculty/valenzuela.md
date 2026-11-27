@@ -7,7 +7,7 @@ An archaeologist from far away. She has more in common with the fossils she exca
 ## Aspects
 - [[faculty|Faculty]]
 - Interest: Scale 7
-- Interest: R0se 7
+- Interest: Rose 7
 - Interest: Edge 7
 - Understands Cracktrack
 - Understands Quechua
